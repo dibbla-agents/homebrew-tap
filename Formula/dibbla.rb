@@ -10,27 +10,27 @@
 class Dibbla < Formula
   desc "Dibbla CLI for managing Dibbla applications"
   homepage "https://dibbla.com"
-  version "1.3.1"
+  version "1.3.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dibbla-agents/dibbla-cli/releases/download/v1.3.1/dibbla_1.3.1_darwin_amd64.tar.gz"
-      sha256 "e272f9f3bc559f9b6a22bd2dea1a11aa2269186af1312da65ee95102236c3ec2"
+      url "https://github.com/dibbla-agents/dibbla-cli/releases/download/v1.3.2/dibbla_1.3.2_darwin_amd64.tar.gz"
+      sha256 "d01158b73cf01943992e06ffcc9f45a3f0b49b7b61d25a9ad5f0c212310b2a53"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dibbla-agents/dibbla-cli/releases/download/v1.3.1/dibbla_1.3.1_darwin_arm64.tar.gz"
-      sha256 "f8b75dbd8b643865cf88884fd3638c115bb651c1237166a8167e0d0365dcb361"
+      url "https://github.com/dibbla-agents/dibbla-cli/releases/download/v1.3.2/dibbla_1.3.2_darwin_arm64.tar.gz"
+      sha256 "f97e549a850879a1c34204fc38388958e85e38ceb5a52b914d9dab1a2dc1c3f8"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dibbla-agents/dibbla-cli/releases/download/v1.3.1/dibbla_1.3.1_linux_amd64.tar.gz"
-      sha256 "96a84bb1ab064432a1f990c06704fc670085a2a6f380afebda75df9501be681e"
+      url "https://github.com/dibbla-agents/dibbla-cli/releases/download/v1.3.2/dibbla_1.3.2_linux_amd64.tar.gz"
+      sha256 "6ffb8fad58619b669feb1fe8c10defbe7c13724ff3ca427a6a63fb83f8019cb7"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dibbla-agents/dibbla-cli/releases/download/v1.3.1/dibbla_1.3.1_linux_arm64.tar.gz"
-      sha256 "2f44b1185f203124982366eb72afb502aac9aedcf79499bad3215c46fece555f"
+      url "https://github.com/dibbla-agents/dibbla-cli/releases/download/v1.3.2/dibbla_1.3.2_linux_arm64.tar.gz"
+      sha256 "afac9c170dfe8491c130274227a29d34c8d567927848b92e6563f80d5806c99b"
     end
   end
 
